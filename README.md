@@ -1,2 +1,2 @@
-# lakehouse-reference-platform
-Medallion lakehouse reference platform on Databricks + Delta Lake with orchestration and data quality
+# Uber Streaming Lakehouse
+A ride-hailing operator in Delhi NCR receives thousands of booking events a day, but ops teams only see yesterday's numbers in spreadsheets. Cancellations, unfulfilled requests, and demand spikes by area are noticed hours late, and messy fields (text "null" values, malformed IDs, status-dependent columns) make the metrics inconsistent. This project builds a near-real-time lakehouse pipeline on Databricks: booking events land continuously, are ingested incrementally, cleaned and quality-checked with failures quarantined, and published as windowed business metrics, orchestrated with failure alerts.
